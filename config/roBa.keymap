@@ -260,6 +260,20 @@
             bindings = <&mkp MB2 &kp V>;
             label = "YMM_MOVIEITEM";
         };
+
+        VirtualDesktop_Left_32: VirtualDesktop_Left_32 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LG(LC(LEFT))>;
+            label = "VIRTUALDESKTOP_LEFT_32";
+        };
+
+        VirtualDeskop_Right_33: VirtualDeskop_Right_33 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp RG(RC(RIGHT))>;
+            label = "VIRTUALDESKOP_RIGHT_33";
+        };
     };
 
     behaviors {
@@ -290,12 +304,12 @@
         FUNCTION {
             bindings = <
 &kp ESC       &kp F7          &kp F8     &kp F9          &kp F10                                      &kp MINUS     &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS
-&kp TAB       &kp F4          &kp F5     &kp F6          &kp F11  &trans             &kp KP_MULTIPLY  &kp NUMBER_0  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &mkp MB2
+&kp TAB       &kp F4          &kp F5     &kp F6          &kp F11  &none              &kp KP_MULTIPLY  &kp NUMBER_0  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &mkp MB2
 &trans        &kp UNDERSCORE  &kp F2     &kp F3          &kp F12  &trans             &none            &kp EQUAL     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp SLASH
 &kp LEFT_ALT  &kp LEFT_WIN    &kp LCTRL  &kp LEFT_SHIFT  &trans   &kp BACKSPACE      &trans           &trans                                                  &Pass_21
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+            sensor-bindings = <&inc_dec_kp (LG(LC(LEFT))) RG(RC(RIGHT))>;
         };
 
         NUM {
