@@ -281,7 +281,7 @@
 &kp Q             &kp L         &kp U      &kp COMMA             &kp PERIOD                                      &kp F        &kp W  &lt 5 R  &kp Y  &kp P
 &kp E             &kp I         &kp A      &kp O                 &kp MINUS    &none                &kp ESCAPE    &kp K        &kp T  &kp N    &kp S  &kp H
 &mt LEFT_SHIFT Z  &kp X         &kp C      &kp V                 &kp COLON    &kp EXCLAMATION      &kp QUESTION  &kp G        &kp D  &kp M    &kp J  &kp B
-&kp LEFT_ALT      &kp LEFT_WIN  &kp LCTRL  &mt LEFT_SHIFT LANG2  &lt 2 LANG1  &kp BACKSPACE        &kp SPACE     &lt 1 ENTER                         &lt 2 RS(RG(S))
+&kp LEFT_ALT      &kp LEFT_WIN  &kp LCTRL  &mt LEFT_SHIFT LANG2  &lt 2 LANG1  &kp BACKSPACE        &kp SPACE     &lt 1 ENTER                         &lt (2) RS(RG(S))
             >;
 
             sensor-bindings = <&inc_dec_kp LEFT RIGHT>;
@@ -294,14 +294,16 @@
 &trans        &kp UNDERSCORE  &kp F2     &kp F3          &kp F12  &trans             &none            &kp EQUAL     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp SLASH
 &kp LEFT_ALT  &kp LEFT_WIN    &kp LCTRL  &kp LEFT_SHIFT  &trans   &kp BACKSPACE      &trans           &trans                                                  &Pass_21
             >;
+
+            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
         NUM {
             bindings = <
-&kp MINUS  &CtrlB_26          &kp UP_ARROW       &YMM_Tab_25        &kp PLUS                                       &kp CARET        &kp AMPERSAND      &kp RCTRL       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&kp SLASH  &kp LEFT_ARROW     &kp DOWN_ARROW     &kp RIGHT_ARROW    &kp ASTERISK  &none            &kp UNDERSCORE  &kp EXCLAMATION  &kp AT_SIGN        &kp HASH        &kp DOLLAR            &kp PERCENT
-&none      &YMM_ImageItem_30  &YMM_SoundItem_29  &YMM_MovieItem_31  &kp PERIOD    &bootloader      &none           &YMM_Group_27    &kp RIGHT_BRACKET  &kp LEFT_BRACE  &YMM_TextItem_28      &kp BACKSLASH
-&trans     &trans             &trans             &trans             &trans        &trans           &trans          &trans                                                                    &kp PIPE
+&kp MINUS  &CtrlB_26          &kp UP_ARROW       &YMM_Tab_25        &kp PLUS                                  &kp CARET        &kp AMPERSAND      &kp RCTRL       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
+&kp SLASH  &kp LEFT_ARROW     &kp DOWN_ARROW     &kp RIGHT_ARROW    &kp ASTERISK  &none       &kp UNDERSCORE  &kp EXCLAMATION  &kp AT_SIGN        &kp HASH        &kp DOLLAR            &kp PERCENT
+&none      &YMM_ImageItem_30  &YMM_SoundItem_29  &YMM_MovieItem_31  &kp PERIOD    &none       &none           &YMM_Group_27    &kp RIGHT_BRACKET  &kp LEFT_BRACE  &YMM_TextItem_28      &kp BACKSLASH
+&trans     &trans             &trans             &trans             &trans        &trans      &trans          &trans                                                                    &kp PIPE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
